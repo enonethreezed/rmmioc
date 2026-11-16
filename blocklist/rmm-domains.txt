@@ -1,7 +1,7 @@
 # RMM connection domains blocklist
 # Source: https://github.com/magicsword-io/LOLRMM.git
-# Generated: 2026-11-09 14:45:18 UTC
-# Total domains: 434
+# Generated: 2026-11-16 14:21:38 UTC
+# Total domains: 433
 # DNS check: A record (dropped NXDOMAIN)
 
 account.flexihub.com
@@ -128,7 +128,6 @@ docs.tacticalrmm.com
 domotz.com
 donkz.nl
 download.hoptodesk.com
-download.pilixo.com
 download.remsupp.com
 downloads.level.io
 downloads.lunixar.com
@@ -233,7 +232,6 @@ lunixar.com
 managedsupport.kaseya.net
 manageengine.com
 mdmsupport.comodo.com
-mdt.qq.com
 meshcentral.com
 metaquest.com
 microuptime.com
@@ -254,6 +252,7 @@ net.anydesk.com
 netbird.io
 netreo.com
 netsupportmanager.com
+neturo.uplus.co.kr
 netviewer.com
 nezha.wiki
 nezhahq.github.io
