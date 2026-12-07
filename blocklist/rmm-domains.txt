@@ -1,7 +1,7 @@
 # RMM connection domains blocklist
 # Source: https://github.com/magicsword-io/LOLRMM.git
-# Generated: 2026-11-30 17:52:53 UTC
-# Total domains: 433
+# Generated: 2026-12-07 17:56:54 UTC
+# Total domains: 431
 # DNS check: A record (dropped NXDOMAIN)
 
 account.flexihub.com
@@ -27,7 +27,6 @@ api.idrive.com
 api.jumpcloud.com
 api.localxpose.io
 api.monitic.com
-api.mremote.io
 api.netbird.io
 api.netreo.com
 api.remote.it
@@ -267,7 +266,6 @@ nvaccess.org
 ocsinventory-ng.org
 one.comodo.com
 online.level.io
-opsbridge.digital
 packagesstore.blob.core.windows.net
 panorama9.com
 parsec.app
