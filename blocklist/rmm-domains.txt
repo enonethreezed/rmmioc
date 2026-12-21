@@ -1,6 +1,6 @@
 # RMM connection domains blocklist
 # Source: https://github.com/magicsword-io/LOLRMM.git
-# Generated: 2026-12-14 23:58:04 UTC
+# Generated: 2026-12-21 13:52:17 UTC
 # Total domains: 431
 # DNS check: A record (dropped NXDOMAIN)
 
