@@ -1,7 +1,7 @@
 # RMM connection domains blocklist
 # Source: https://github.com/magicsword-io/LOLRMM.git
-# Generated: 2026-12-21 13:52:17 UTC
-# Total domains: 431
+# Generated: 2026-12-28 15:11:24 UTC
+# Total domains: 432
 # DNS check: A record (dropped NXDOMAIN)
 
 account.flexihub.com
@@ -127,6 +127,7 @@ docs.tacticalrmm.com
 domotz.com
 donkz.nl
 download.hoptodesk.com
+download.pilixo.com
 download.remsupp.com
 downloads.level.io
 downloads.lunixar.com
